@@ -2,7 +2,6 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Estimulo;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 
@@ -87,31 +86,82 @@ class EstimuloController extends Controller
 
     public function muestraRecepcion1()
     {
-        $sql = "Select * from horariosEstimulo2025 where estatus=0 order by nombre asc";
-        $emps = DB::select(DB::raw($sql));
+        $emps = DB::table('horariosEstimulo2025')
+            ->where('estatus', 0)
+            ->orderBy('nombre')
+            ->get();
 
-        $hoy = date_format(now(), 'Y-m-d'); // fecha del dia en curso            
+        $est1 = DB::table('horariosEstimulo2025')
+            ->where('estatus', 1)
+            ->selectRaw('COUNT(*) as total')
+            ->get();
 
-        // Querys para reportes estadísticos
-        // $qry = "Select count(*) as total from horariosEstimulo2025 where estatus = 1 AND (DATE(fechaRegistro) BETWEEN '$hoy' AND  '$hoy')";
-        $qry = "Select count(*) as total from horariosEstimulo2025 where estatus = 1 AND (DATE(fechaRegistro) BETWEEN '2025-12-20' AND  '2025-12-20')";
-        $est1 = DB::select($qry);        
         return view('recepcion1', compact('emps', 'est1'));
     }
 
     public function recepcion1(Request $request)
     {
-        $sql = "Update horariosEstimulo2025 set estatus=1, fechaRegistro='" . now() . "' where numEmpleado=" . $request->empleado;
-        $registro = DB::update(DB::raw($sql));
-        return redirect('muestraRecepcion1')->with('success', '¡Registro Exitoso!');
+        $request->validate(['empleado' => ['required', 'string']]);
 
-        // $registro = Estimulo::where('numEmpleado', '=', $request->empleado)->first();
-        // if ($registro) {
-        //     $registro->estatus = 1;
-        //     $registro->fechaRegistro = now();
-        //     $registro->update();
-        //     return redirect('muestraRecepcion1')->with('success', '¡Registro Exitoso!');
-        // }
+        $empleado = DB::table('horariosEstimulo2025')
+            ->where('numEmpleado', $request->empleado)
+            ->where('estatus', 0)
+            ->first();
+
+        if (!$empleado) {
+            return redirect()->route('muestraRecepcion1')->with('error', 'No se encontró un registro pendiente para esta persona.');
+        }
+
+        if ((int) $empleado->crucetipo === 1 && $empleado->fechaEntregaTarGas === null) {
+            return redirect()->route('mesaEntregaTarGas', ['empleado' => $request->empleado])
+                ->with('error', 'Primero debe entregar la tarjeta de gasolina en la mesa correspondiente.');
+        }
+
+        DB::table('horariosEstimulo2025')
+            ->where('numEmpleado', $request->empleado)
+            ->where('estatus', 0)
+            ->update(['estatus' => 1, 'fechaRegistro' => now()]);
+
+        return redirect()->route('muestraRecepcion1')->with('success', '¡Registro exitoso!');
+    }
+
+    public function mesaEntregaTarGas(Request $request)
+    {
+        $emps = DB::table('horariosEstimulo2025')
+            ->where('crucetipo', 1)
+            ->whereNull('fechaEntregaTarGas')
+            ->orderBy('nombre')
+            ->get();
+
+        $empleadoEntregado = null;
+        if ($request->filled('empleado')) {
+            $empleadoEntregado = DB::table('horariosEstimulo2025')
+                ->where('numEmpleado', $request->empleado)
+                ->where('crucetipo', 1)
+                ->whereNotNull('fechaEntregaTarGas')
+                ->first();
+        }
+
+        return view('entregaTarGas', compact('emps', 'empleadoEntregado'));
+    }
+
+    public function entregaTarGas(Request $request)
+    {
+        $request->validate(['empleado' => ['required', 'string']]);
+
+        $actualizados = DB::table('horariosEstimulo2025')
+            ->where('numEmpleado', $request->empleado)
+            ->where('crucetipo', 1)
+            ->whereNull('fechaEntregaTarGas')
+            ->update(['fechaEntregaTarGas' => now()]);
+
+        if (!$actualizados) {
+            return redirect()->route('mesaEntregaTarGas')
+                ->with('error', 'No se pudo registrar la entrega. Verifica que la persona tenga una tarjeta pendiente.');
+        }
+
+        return redirect()->route('mesaEntregaTarGas', ['empleado' => $request->empleado])
+            ->with('success', 'Tarjeta de gasolina entregada correctamente.');
     }
 
     public function reporte()
@@ -127,7 +177,7 @@ class EstimuloController extends Controller
             nombre,                          
             DATE_FORMAT(fechaRegistro,'%d/%m/%Y %H:%i:%s') fecha,             
             mesa
-            FROM horariosEstimulo2025 tt 
+            FROM horariosEstimulo2025 tt
             WHERE DATE(fechaRegistro) BETWEEN '$request->fecha1' AND  '$request->fecha2'       
             ORDER BY fecha ASC";
 

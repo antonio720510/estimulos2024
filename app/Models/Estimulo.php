@@ -11,5 +11,5 @@ class Estimulo extends Model
     //protected $table = 'EmpleadosEstimulo';
     //protected $fillable = ['numEmpleado', 'idEmpleado','paterno','materno','nombre','fechaRegistro','estatus'];
     protected $table = 'horariosEstimulo2025';
-    protected $fillable = ['numEmpleado', 'paterno','materno','nombre','fechaRegistro','estatus', 'fechaentrega','horario'];
+    protected $fillable = ['numEmpleado', 'paterno','materno','nombre','fechaRegistro','estatus', 'fechaentrega','horario', 'fechaEntregaTarGas'];
 }

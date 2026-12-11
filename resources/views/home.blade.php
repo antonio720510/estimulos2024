@@ -11,44 +11,42 @@
         type="text/css">
     <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" type="text/css">
     <!-- Bootstrap Core Css -->
-    <link href="{{ asset('public/plugins/bootstrap/css/bootstrap.css') }}" rel="stylesheet">
+    <link href="{{ asset('plugins/bootstrap/css/bootstrap.css') }}" rel="stylesheet">
     <!-- Waves Effect Css -->
-    <link href="{{ asset('public/plugins/node-waves/waves.css') }}" rel="stylesheet" />
+    <link href="{{ asset('plugins/node-waves/waves.css') }}" rel="stylesheet" />
     <!-- Animation Css -->
-    <link href="{{ asset('public/plugins/animate-css/animate.css') }}" rel="stylesheet" />
+    <link href="{{ asset('plugins/animate-css/animate.css') }}" rel="stylesheet" />
     <!-- Colorpicker Css -->
-    <link href="{{ asset('public/plugins/bootstrap-colorpicker/css/bootstrap-colorpicker.css') }}" rel="stylesheet" />
+    <link href="{{ asset('plugins/bootstrap-colorpicker/css/bootstrap-colorpicker.css') }}" rel="stylesheet" />
     <!-- Dropzone Css -->
-    <link href="{{ asset('public/plugins/dropzone/dropzone.css') }}" rel="stylesheet">
+    <link href="{{ asset('plugins/dropzone/dropzone.css') }}" rel="stylesheet">
     <!-- Multi Select Css -->
-    <link href="{{ asset('public/plugins/multi-select/css/multi-select.css') }}" rel="stylesheet">
+    <link href="{{ asset('plugins/multi-select/css/multi-select.css') }}" rel="stylesheet">
     <!-- Bootstrap Spinner Css -->
-    <link href="{{ asset('public/plugins/jquery-spinner/css/bootstrap-spinner.css') }}" rel="stylesheet">
+    <link href="{{ asset('plugins/jquery-spinner/css/bootstrap-spinner.css') }}" rel="stylesheet">
     <!-- Bootstrap datePicker Css -->
-    <link href="{{ asset('public/plugins/bootstrap-datepicker/css/bootstrap-datepicker.css') }}" rel="stylesheet">
+    <link href="{{ asset('plugins/bootstrap-datepicker/css/bootstrap-datepicker.css') }}" rel="stylesheet">
     <!-- Bootstrap Tagsinput Css -->
-    <link href="{{ asset('public/plugins/bootstrap-tagsinput/bootstrap-tagsinput.css') }}" rel="stylesheet">
+    <link href="{{ asset('plugins/bootstrap-tagsinput/bootstrap-tagsinput.css') }}" rel="stylesheet">
     <!-- Bootstrap Select Css -->
-    <!-- <link href="{{ asset('public/plugins/bootstrap-select/css/bootstrap-select.css') }}" rel="stylesheet" /> -->
+    <!-- <link href="{{ asset('plugins/bootstrap-select/css/bootstrap-select.css') }}" rel="stylesheet" /> -->
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
     <!-- noUISlider Css -->
 
-    <link href="{{ asset('public/plugins/nouislider/nouislider.min.css') }}" rel="stylesheet" />
+    <link href="{{ asset('plugins/nouislider/nouislider.min.css') }}" rel="stylesheet" />
     <!-- Custom Css -->
-    <link href="{{ asset('public/css/style.css') }}" rel="stylesheet">
-
-    <link rel="stylesheet" href="{{ asset('public/css/style.css') }}">•••
+    <link href="{{ asset('css/style.css') }}" rel="stylesheet">
 
     <!-- AdminBSB Themes. You can choose a theme from css/themes instead of get all themes -->
-    <link href="{{ asset('public/css/themes/all-themes.css') }}" rel="stylesheet" />
-    <link href="{{ asset('public/plugins/jquery-datatable/skin/bootstrap/css/dataTables.bootstrap.css') }}"
+    <link href="{{ asset('css/themes/all-themes.css') }}" rel="stylesheet" />
+    <link href="{{ asset('plugins/jquery-datatable/skin/bootstrap/css/dataTables.bootstrap.css') }}"
         rel="stylesheet">
 
     <!-- DataTables para exportar excell, pdf -->
-    <link href="{{ asset('public/DataTables/Buttons-2.2.2/css/buttons.dataTables.min.css') }}" rel="stylesheet">
-    <link href="{{ asset('public/DataTables/datatables.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('DataTables/Buttons-2.2.2/css/buttons.dataTables.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('DataTables/datatables.min.css') }}" rel="stylesheet">
     <!-- Select2 -->
     <link rel="stylesheet" href="{{ asset('bower_components/select2/dist/css/select2.min.css') }}">
 
@@ -103,7 +101,6 @@
     <div class="search-bar">
         <div class="search-icon">
             <i class="material-icons">search</i>
-            <link href="{{ asset('public/plugins/jquery-spinner/css/bootstrap-datepicker.css') }}" rel="stylesheet">
         </div>
         <input type="text" placeholder="START TYPING...">
         <div class="close-search">
@@ -135,7 +132,7 @@
             <!-- User Info -->
             <div class="user-info">
                 <div class="info-container">
-                    {{-- <img src="{{ asset('public/images/user-img-background.png') }}" width="60" height="60" /> --}}
+                    {{-- <img src="{{ asset('images/user-img-background.png') }}" width="60" height="60" /> --}}
                     <img src="{{asset('images/LOGO FGJEM 2024-h66px.jpg')}}"  height="60"/>
                 </div>
             </div>
@@ -169,8 +166,6 @@
                         </li>
 
                         {{-- <li>
-                            <link href="{{ asset('public/plugins/jquery-spinner/css/bootstrap-datepicker.css') }}"
-                                rel="stylesheet">
                             <a href="javascript:void(0);" class="menu-toggle">
                                 <i class="material-icons">perm_media</i>
                                 <span>Empleado</span>
@@ -199,52 +194,52 @@
                 <!-- #END# Input Slider -->
             </div>
         </section>
-        <script src="{{ asset('public/plugins/jquery/jquery.min.js') }}"></script>
+        <script src="{{ asset('plugins/jquery/jquery.min.js') }}"></script>
         <!-- Bootstrap Core Js -->
-        <script src="{{ asset('public/plugins/bootstrap/js/bootstrap.js') }}"></script>
+        <script src="{{ asset('plugins/bootstrap/js/bootstrap.js') }}"></script>
         <!-- Select Plugin Js -->
-        <!-- <script src="{{ asset('public/plugins/bootstrap-select/js/bootstrap-select.js') }}"></script> -->
+        <!-- <script src="{{ asset('plugins/bootstrap-select/js/bootstrap-select.js') }}"></script> -->
         <!-- Slimscroll Plugin Js -->
-        <script src="{{ asset('public/plugins/jquery-slimscroll/jquery.slimscroll.js') }}"></script>
+        <script src="{{ asset('plugins/jquery-slimscroll/jquery.slimscroll.js') }}"></script>
         <!-- Bootstrap Colorpicker Js -->
-        <script src="{{ asset('public/plugins/bootstrap-colorpicker/js/bootstrap-colorpicker.js') }}"></script>
+        <script src="{{ asset('plugins/bootstrap-colorpicker/js/bootstrap-colorpicker.js') }}"></script>
         <!-- Bootstrap datePicker Css -->
-        <script src="{{ asset('public/plugins/bootstrap-datepicker/js/bootstrap-datepicker.js') }}"></script>
+        <script src="{{ asset('plugins/bootstrap-datepicker/js/bootstrap-datepicker.js') }}"></script>
         <!-- Dropzone Plugin Js -->
-        <script src="{{ asset('public/plugins/dropzone/dropzone.js') }}"></script>
+        <script src="{{ asset('plugins/dropzone/dropzone.js') }}"></script>
         <!-- Input Mask Plugin Js -->
-        <script src="{{ asset('public/plugins/jquery-inputmask/jquery.inputmask.bundle.js') }}"></script>
+        <script src="{{ asset('plugins/jquery-inputmask/jquery.inputmask.bundle.js') }}"></script>
         <!-- Multi Select Plugin Js -->
-        <script src="{{ asset('public/plugins/multi-select/js/jquery.multi-select.js') }}"></script>
+        <script src="{{ asset('plugins/multi-select/js/jquery.multi-select.js') }}"></script>
         <!-- Jquery Spinner Plugin Js -->
-        <script src="{{ asset('public/plugins/jquery-spinner/js/jquery.spinner.js') }}"></script>
+        <script src="{{ asset('plugins/jquery-spinner/js/jquery.spinner.js') }}"></script>
         <!-- Bootstrap Tags Input Plugin Js -->
-        <script src="{{ asset('public/plugins/bootstrap-tagsinput/bootstrap-tagsinput.js') }}"></script>
+        <script src="{{ asset('plugins/bootstrap-tagsinput/bootstrap-tagsinput.js') }}"></script>
         <!-- noUISlider Plugin Js -->
-        <script src="{{ asset('public/plugins/nouislider/nouislider.js') }}"></script>
+        <script src="{{ asset('plugins/nouislider/nouislider.js') }}"></script>
         <!-- Waves Effect Plugin Js -->
-        <script src="{{ asset('public/plugins/node-waves/waves.js') }}"></script>
+        <script src="{{ asset('plugins/node-waves/waves.js') }}"></script>
 
         <!-- DataTables -->
-        <script src="{{ asset('public/bower_components/datatables.net/js/jquery.dataTables.min.js') }}"></script>
-        <script src="{{ asset('public/bower_components/datatables.net-bs/js/dataTables.responsive.min.js') }}"></script>
-        <script src="{{ asset('public/bower_components/datatables.net-bs/js/dataTables.bootstrap.min.js') }}"></script>
+        <script src="{{ asset('bower_components/datatables.net/js/jquery.dataTables.min.js') }}"></script>
+        <script src="{{ asset('bower_components/datatables.net-bs/js/dataTables.responsive.min.js') }}"></script>
+        <script src="{{ asset('bower_components/datatables.net-bs/js/dataTables.bootstrap.min.js') }}"></script>
 
         <!-- Datatables con botones excel, pdf -->
-        <script src="{{ asset('public/DataTables/datatables.min.js') }}"></script>
-        <script src="{{ asset('public/DataTables/Buttons-2.2.2/js/dataTables.buttons.min.js') }}"></script>
-        <script src="{{ asset('public/DataTables/JSZip-2.5.0/jszip.min.js') }}"></script>
-        <script src="{{ asset('public/DataTables/pdfmake-0.1.36/pdfmake.min.js') }}"></script>
-        <script src="{{ asset('public/DataTables/pdfmake-0.1.36/vfs_fonts.js') }}"></script>
-        <script src="{{ asset('public/DataTables/Buttons-2.2.2/js/buttons.html5.min.js') }}"></script>
-        <script src="{{ asset('public/DataTables/Buttons-2.2.2/js/buttons.print.min.js') }}"></script>
+        <script src="{{ asset('DataTables/datatables.min.js') }}"></script>
+        <script src="{{ asset('DataTables/Buttons-2.2.2/js/dataTables.buttons.min.js') }}"></script>
+        <script src="{{ asset('DataTables/JSZip-2.5.0/jszip.min.js') }}"></script>
+        <script src="{{ asset('DataTables/pdfmake-0.1.36/pdfmake.min.js') }}"></script>
+        <script src="{{ asset('DataTables/pdfmake-0.1.36/vfs_fonts.js') }}"></script>
+        <script src="{{ asset('DataTables/Buttons-2.2.2/js/buttons.html5.min.js') }}"></script>
+        <script src="{{ asset('DataTables/Buttons-2.2.2/js/buttons.print.min.js') }}"></script>
 
         <!-- Custom Js -->
-        <script src="{{ asset('public/js/admin.js') }}"></script>
+        <script src="{{ asset('js/admin.js') }}"></script>
 
-        <script src="{{ asset('public/js/pages/tables/jquery-datatable.js') }}"></script>
+        <script src="{{ asset('js/pages/tables/jquery-datatable.js') }}"></script>
         <!-- Demo Js -->
-        <script src="{{ asset('public/js/demo.js') }}"></script>
+        <script src="{{ asset('js/demo.js') }}"></script>
 
         <!-- Select2 -->
         <script src="{{ asset('bower_components/select2/dist/js/select2.js') }}"></script>
@@ -317,6 +312,7 @@
             });
 
             $("#empleado").select2();
+            $("#empleadoTarGas").select2();
             $("#empleado2").select2();
             $("#empleado3").select2();
             $("#selectReactivar").select2();
@@ -386,27 +382,63 @@
                     e.preventDefault();
                     idEmp = $('#empleado').val();
                     var crucetipo = Number($('#empleado option:selected').attr('data-crucetipo'));
-                    $('#avisoCanjeGosalina').toggle(crucetipo === 1);
+                    var tarjetaGasPendiente = crucetipo === 1 && !$('#empleado option:selected').attr('data-fechaentregatargas');
+                    $('#avisoCanjeGasolina').toggle(tarjetaGasPendiente);
                     $("#datosgrales").text("");
+                    if (tarjetaGasPendiente) {
+                        $("#btnRecep1").hide();
+                        $("#btnReset").show();
+                        $("#mesa, #fechaHora").val("");
+                        $(".mesa, .fechaHora").hide();
+                    }
                     $.ajax({
-                        url: 'datosemp',
+                        url: "{{ route('datosemp') }}",
                         type: 'POST',
                         data: {
                             idEmp: idEmp,
                         },
                         dataType: 'JSON',
                         success: function(response) {
-                            $("#datosgrales").append(response.html);
+                            $("#datosgrales").html(response.html || '');
                             $("#nombre").val($("#empleado option:selected").data('nombre'));
                             $("#paterno").val($("#empleado option:selected").data('paterno'));
                             $("#materno").val($("#empleado option:selected").data('materno'));
                             $("#idEmpleado").val($("#empleado option:selected").data('idempleado'));
-                            $("#btnRecep1").show();
+                            $("#btnRecep1").toggle(!tarjetaGasPendiente);
                             $("#btnReset").show();
-                            $("#mesa").val($("#empleado option:selected").data('mesa'));
-                            $("#fechaHora").val($("#empleado option:selected").data('fechahoraentrega'));
-                            $(".mesa").show();
-                            $(".fechaHora").show();
+                            if (!tarjetaGasPendiente) {
+                                $("#mesa").val($("#empleado option:selected").data('mesa'));
+                                $("#fechaHora").val($("#empleado option:selected").data('fechahoraentrega'));
+                                $(".mesa").show();
+                                $(".fechaHora").show();
+                            }
+                        },
+                        error: function() {
+                            $("#datosgrales").html('<div class="alert alert-warning" role="alert">No fue posible cargar la fotografía y los datos de la persona.</div>');
+                        }
+                    });
+                });
+
+                // Mostrar fotografía y datos al seleccionar una persona para entregar tarjeta de gasolina.
+                $('#empleadoTarGas').on('change', function() {
+                    var idEmp = $(this).val();
+                    var datosEmpleado = $('#datosEmpleadoTarGas');
+
+                    datosEmpleado.empty();
+                    if (!idEmp) {
+                        return;
+                    }
+
+                    $.ajax({
+                        url: "{{ route('datosemp') }}",
+                        type: 'POST',
+                        data: { idEmp: idEmp },
+                        dataType: 'JSON',
+                        success: function(response) {
+                            datosEmpleado.html(response.html || '');
+                        },
+                        error: function() {
+                            datosEmpleado.html('<div class="alert alert-warning" role="alert">No fue posible cargar la fotografía y los datos de la persona.</div>');
                         }
                     });
                 });

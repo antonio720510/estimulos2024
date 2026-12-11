@@ -73,6 +73,10 @@ class UsuariosController extends Controller
             Session::put('id_rol', $administrador[0]->id_rol);
             Session::put('sessionid_usuario', $administrador[0]->id);
 
+            if ((string) $administrador[0]->id_rol === '10') {
+                return redirect()->route('mesaEntregaTarGas');
+            }
+
             $emps = $this->completosApi();
 
             // recepcion 1

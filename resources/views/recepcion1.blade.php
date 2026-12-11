@@ -199,6 +199,7 @@
                                     data-numempleado="{{ $emp->numEmpleado }}"
                                     data-nombre="{{ $emp->nombre }}"
                                     data-crucetipo="{{ $emp->crucetipo }}"
+                                    data-fechaentregatargas="{{ $emp->fechaEntregaTarGas }}"
                                     data-mesa="{{ $emp->mesa }}"
                                     data-fechahoraentrega="{{ $emp->fechaentrega }} {{ $emp->horario }}">
                                     {{ $emp->numEmpleado }} - {{ $emp->nombre }}
@@ -208,7 +209,7 @@
                         <p class="recepcion-help">Puedes buscar por número de empleado o por nombre.</p>
 
                         <div id="avisoCanjeGasolina" class="alert alert-warning" role="alert" style="display: none;">
-                            <strong>Atención:</strong> Pasar antes a canje de tarjeta de Gasolina.
+                            <strong>Atención:</strong> Pase a la Mesa de Entrega de Tarjeta de Gasolina antes de recibir el estímulo.
                         </div>
 
                         <input type="hidden" id="paterno" name="paterno" value="">

@@ -78,9 +78,10 @@ Route::post('reportePeriodo',[SomatometriaController::class,'reportePeriodo'])->
 // ESTIMULOS
 route::get('muestraRecepcion1',[EstimuloController::class,'muestraRecepcion1'])->name('muestraRecepcion1');
 Route::post('recepcion1', [EstimuloController::class,'recepcion1'])->name('recepcion1');
+Route::get('mesaEntregaTarGas', [EstimuloController::class, 'mesaEntregaTarGas'])->name('mesaEntregaTarGas');
+Route::post('entregaTarGas', [EstimuloController::class, 'entregaTarGas'])->name('entregaTarGas');
 route::get('reporteEstimulos',[EstimuloController::class,'reporte'])->name('reporteEstimulos');
 route::post('reporteEstimulosPeriodo',[EstimuloController::class,'reporteEstimulosPeriodo'])->name('reporteEstimulosPeriodo');
-
 
 
 
