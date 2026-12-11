@@ -385,6 +385,8 @@
                 $('#empleado').on('change', function(e) {                    
                     e.preventDefault();
                     idEmp = $('#empleado').val();
+                    var crucetipo = Number($('#empleado option:selected').attr('data-crucetipo'));
+                    $('#avisoCanjeGosalina').toggle(crucetipo === 1);
                     $("#datosgrales").text("");
                     $.ajax({
                         url: 'datosemp',

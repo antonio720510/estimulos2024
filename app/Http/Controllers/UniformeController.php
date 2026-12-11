@@ -215,14 +215,15 @@ class UniformeController extends Controller
 
             if ($emp) {
                 //Foto 
-                $urlfoto = "http://10.210.4.114/fgj/imagenes/servidores/" . $request->idEmp . ".jpg";
+                //$urlfoto = "http://10.210.4.114/fgj/imagenes/servidores/" . $request->idEmp . ".jpg";
+                $urlfoto = "http://intranet.fiscaliaedomex.gob.mx/imagenes/servidores/" . $request->idEmp . ".jpg";
                 $html = "";
 
                 $html = "<br><div class='row'>";
                 $html .= '<div class="col-md-4" align="right"><img src="' . $urlfoto . '" class="img-fluid rounded-start" alt="..." width="125px">';
                 $html .= '</div>';
                 $html .= "<div class='col-md-8' align='left'>";
-                $html .= '<p class="card-text"><b>NOMBRE:</b> ' . $emp->paterno . " " . $emp->materno . " " . $emp->nombre . '</p>';
+                $html .= '<p class="card-text"><b>NOMBRE::</b> ' . $emp->paterno . " " . $emp->materno . " " . $emp->nombre . '</p>';
                 $html .= '<p class="card-text"><b>CLAVE SERVIDOR PÚBLICO:</b> ' . $emp->numEmpleado . '</p>';
                 $html .= '<p class="card-text"><b>PUESTO LABORAL:</b> ' . $emp->desPuestoLaboral . '</p>';
                 $html .= '<p class="card-text"><b>ADSCRIPCIÓN ACTUAL:</b> ' . $emp->adscripcionActual . '</p>';
@@ -264,7 +265,8 @@ class UniformeController extends Controller
 
             //Foto
             //$urlfoto = "http://10.60.10.3/fgj/imagenes/servidores/" . $idEmp . ".jpg";
-            $urlfoto = "public/imagenes/servidores/" . $idEmp . ".jpg";
+            //$urlfoto = "public/imagenes/servidores/" . $idEmp . ".jpg";
+            $urlfoto = "http://intranet.fiscaliaedomex.gob.mx/imagenes/servidores/" . $request->idEmp . ".jpg";
             $html = "";
 
             foreach ($emps as $emp) {

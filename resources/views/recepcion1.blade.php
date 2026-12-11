@@ -71,6 +71,7 @@
                                             {{-- data-paterno={{$emp->paterno}}
                                             data-materno={{$emp->materno}} --}}
                                             data-nombre={{$emp->nombre}}
+                                            data-crucetipo="{{ $emp->crucetipo }}"
                                             data-mesa='{{$emp->mesa}}'
                                             data-fechaHoraEntrega='{{$emp->fechaentrega}} {{$emp->horario}}'
                                             >
@@ -79,6 +80,9 @@
                                         </option>
                                         @endforeach
                                     </select>
+                                    <div id="avisoCanjeGosalina" class="alert alert-warning" role="alert" style="display: none; margin-top: 10px;">
+                                        Pasar antes a canje de tarjeta de Gosalina
+                                    </div>
                                     {{-- <input type="hidden" id="idEmpleado" name="idEmpleado" value=""> --}}
                                     <input type="hidden" id="paterno" name="paterno" value="">
                                     <input type="hidden" id="materno" name="materno" value="">
